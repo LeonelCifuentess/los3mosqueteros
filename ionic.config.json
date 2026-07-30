@@ -1,0 +1,7 @@
+{
+  "name": "los3mosqueteros",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
